@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Exercícios com Laços</title>
+</head>
+<body>
+  <h1>Exercícios JavaScript (Estilo Java)</h1>
+
+  <script>
+    // 1. For – Contar de 1 a 10
+    for (let i = 1; i <= 10; i++) {
+      console.log(i);
+    }
+
+    // 2. While – Soma de 1 a 50
+    let soma = 0;
+    let n = 1;
+    while (n <= 50) {
+      soma += n;
+      n++;
+    }
+    console.log("Soma:", soma);
+
+    // 3. Contagem regressiva
+    let numero = Number(prompt("Digite um número:"));
+    for (let i = numero; i >= 0; i--) {
+      console.log(i);
+    }
+
+    // 4. Do...While
+    let texto;
+    do {
+      texto = prompt("Digite algo (ok para sair):");
+    } while (texto !== "ok");
+
+    // 5. Função tabuada
+    function tabuada(num) {
+      for (let i = 1; i <= 10; i++) {
+        console.log(`${num} x ${i} = ${num * i}`);
+      }
+    }
+
+    let tab = Number(prompt("Digite um número para tabuada:"));
+    tabuada(tab);
+
+    // 6. Contar pares
+    let pares = 0;
+    let c = 1;
+    while (c <= 100) {
+      if (c % 2 === 0) pares++;
+      c++;
+    }
+    console.log("Pares:", pares);
+
+    // 7. Mostrar letras
+    let palavra = prompt("Digite uma palavra:");
+    for (let i = 0; i < palavra.length; i++) {
+      console.log(palavra[i]);
+    }
+
+    // 8. Função quadrado
+    function quadrado(num) {
+      return num * num;
+    }
+
+    let numQ = Number(prompt("Digite um número:"));
+    console.log("Quadrado:", quadrado(numQ));
+
+    // 9. Repetir frase
+    let frase = prompt("Digite uma frase:");
+    let vezes = Number(prompt("Quantas vezes?"));
+    for (let i = 0; i < vezes; i++) {
+      console.log(frase);
+    }
+
+    // 10. Sistema de senha
+    const senha = "1234";
+    let tentativas = 0;
+    let digitada;
+
+    while (tentativas < 3) {
+      digitada = prompt("Digite a senha:");
+      if (digitada === senha) {
+        console.log("Senha correta!");
+        break;
+      }
+      tentativas++;
+    }
+
+    if (tentativas === 3) {
+      console.log("Acesso bloqueado");
+    }
+  </script>
+</body>
+</html>
